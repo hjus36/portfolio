@@ -89,7 +89,7 @@ STM32 펌웨어 제어와 직접 설계한 기구부를 결합하여 실제 동�
 
 <br />
 
-## Projects in Progress
+---
 
 ### 4. 🤖 Bedside SleepTech Robot Arm
 
@@ -106,7 +106,7 @@ STM32 펌웨어 제어와 직접 설계한 기구부를 결합하여 실제 동�
   - 50 Hz 선형 보간 궤적 생성, ToF Depth Feedback, 부하전류 기반 파지 검출 및 예외 발생 시 Home Position Rollback
   - SO-101 End-effector 재설계 및 구동계 개선, Arduino-메인 제어기 간 Serial 통신
 
-공동 생활 공간에서 발생하는 수면 간섭을 줄이기 위해 **취침 전 편의 기능 → 비접촉 수면 모니터링 → 무소음 기상**을 하나의 로봇 시스템으로 연결하는 Bedside SleepTech 플랫폼을 개발하고 있습니다.
+공동 생활 공간의 수면 간섭을 줄이기 위해 **취침 전 편의 기능 → 비접촉 수면 모니터링 → 무소음 기상**을 연계하는 Bedside SleepTech 로봇 시스템 프로젝트입니다.
 
 - [Project Repository](https://github.com/hjus36/cdp)
 
