@@ -17,9 +17,10 @@ STM32 기반 펌웨어 제어와 PCB 설계, 3D 기구 설계를 중심으로 �
 # 🛠 Technical Skills
 
 ### Embedded System & Hardware
-- **MCU** : STM32H743, ATmega128, Arduino
+- **MCU** : STM32F405, STM32H743, ATmega128, Arduino
 - **Firmware** : C, STM32 HAL
-- **Interface & Control** : GPIO, Timer/PWM, UART, Sensor & Actuator Control
+- **Interface & Control** : GPIO, Timer/PWM, UART, SPI, I²C, Sensor & Actuator Control
+- **Model-Based Design** : MATLAB/Simulink, PID Control, C Code Generation, SIL
 - **Hardware Design** : Schematic Design, PCB Layout & Routing, ERC/DRC Verification
 - **Mechanical Design** : 3D CAD Modeling, 3D Printing
 
@@ -39,7 +40,8 @@ STM32 기반 펌웨어 제어와 PCB 설계, 3D 기구 설계를 중심으로 �
 
 ### Tools
 - **Embedded** : STM32CubeMX, STM32CubeIDE, STM32CubeProgrammer, Microchip Studio
-- **Simulation** : Proteus
+- **Simulation** : Proteus, MATLAB/Simulink
+- **Data Monitoring** : Serial Studio, QGroundControl
 - **PCB / EDA** : Altium Designer
 - **3D CAD** : SOLIDWORKS
 - **IDE** : Visual Studio, PyCharm
@@ -49,7 +51,30 @@ STM32 기반 펌웨어 제어와 PCB 설계, 3D 기구 설계를 중심으로 �
 
 # 📝 Projects
 
-## 1. ♻️ AI 기반 분리수거 가이드
+## 1. 🚁 STM32 Flight System (LKM_FC_V1)
+
+> **개인 프로젝트 · 커스텀 드론 비행제어 시스템 개발**
+
+- **분야** : Embedded System / PCB Design / Control Engineering
+- **MCU** : STM32F405RGT6
+- **기술** : C, STM32 HAL, Altium Designer, MATLAB/Simulink, Python
+- **주요 구현**
+  - 36 × 36 mm 4층 Flight Controller PCB 설계, 양면 SMT 제작 및 수동 납땜
+  - BNO086, ICM-20602, LPS22HH 센서 인터페이스 및 iBUS 조종 입력·PWM 모터 제어
+  - GPS(UBX) 수신, 무선 Telemetry 및 Serial Studio·QGroundControl 연동
+  - MATLAB/Simulink 기반 Roll/Pitch 제어 모델 설계, C 코드 생성 및 SIL 검증
+  - 실제 기체 통합, 수동 비행 시험 및 자세·모터 명령 데이터 분석
+
+자체 제작한 비행제어 보드를 드론에 탑재하여 실제 비행에 성공했으며, 모델 기반 제어 개발과 실기체 시험을 통해 하드웨어 설계부터 시스템 통합까지 수행했습니다.
+
+- [Project Repository](https://github.com/hjus36/STM32-Flight-System)
+- [비행 영상](https://youtu.be/7cHwnUnRalQ)
+
+<br />
+
+---
+
+## 2. ♻️ AI 기반 분리수거 가이드
 
 > **멋쟁이사자처럼 대학 13기 중앙 해커톤 팀 프로젝트**  
 > **2025 세종 DX 해커톤 (SW융합클러스터 인재상)**
@@ -71,7 +96,7 @@ AI 이미지 인식과 검색 기능을 활용해 사용자가 올바른 분리�
 
 ---
 
-## 2. 📊 다이나모미터 센서 데이터 분석 및 이상 탐지
+## 3. 📊 다이나모미터 센서 데이터 분석 및 이상 탐지
 
 > **인턴십 프로젝트**
 
@@ -91,7 +116,7 @@ AI 이미지 인식과 검색 기능을 활용해 사용자가 올바른 분리�
 
 ---
 
-## 3. 🧴 STM32 기반 자동 손세정제
+## 4. 🧴 STM32 기반 자동 손세정제
 
 > **대학 교과목 임베디드 시스템 프로젝트**
 
@@ -113,7 +138,7 @@ STM32 펌웨어 제어와 직접 설계한 기구부를 결합하여 실제 동�
 
 ---
 
-## 4. 🔌 STM32H743 / ATmega128 PCB Design
+## 5. 🔌 STM32H743 / ATmega128 PCB Design
 
 > **대학 교과목 PCB 설계 프로젝트**
 
@@ -136,7 +161,7 @@ STM32 펌웨어 제어와 직접 설계한 기구부를 결합하여 실제 동�
 
 # 🚧 Projects in Progress
 
-## 5. 🤖 Bedside SleepTech Robot Arm (In Progress)
+## 6. 🤖 Bedside SleepTech Robot Arm (In Progress)
 
 > **창의적 종합설계 경진대회 (CDP, Capstone Design Project)**
 
@@ -159,7 +184,7 @@ STM32 펌웨어 제어와 직접 설계한 기구부를 결합하여 실제 동�
 
 ---
 
-## 6. 📈 예비캡스톤디자인
+## 7. 📈 예비캡스톤디자인
 
 > **Status : Planning / In Progress**
 
