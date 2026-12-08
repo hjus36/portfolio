@@ -197,6 +197,31 @@ AI 이미지 인식과 검색 기능을 활용해 사용자가 올바른 분리�
 
 <br />
 
+## Projects in Progress
+
+### 8. 🏭 제조공정 데이터 기반 품질위험 예측 및 공정편차 분석
+
+> **충청권 특화산업연계 수요기반 ICT 현장적용 프로젝트 · 과제 6 · 무한루프**  
+> **Status : In Progress**
+
+- **분야** : Industrial AI / Data Analysis / Web Application
+- **역할** : 팀 대표
+- **담당 분야** : 데이터 전처리·분석, ML 모델 비교·검증, Backend/API 개발
+- **기술** : Python, scikit-learn, XGBoost, FastAPI, SQLite, React
+- **주요 개발 내용 (팀)**
+  - 사출성형 공정 데이터 전처리 및 사후측정 변수 제외를 통한 데이터 누수 방지
+  - Logistic Regression, Random Forest, XGBoost, SVM 비교 및 실험 그룹 기반 교차검증
+  - 성능·일반화 조건을 통과한 모델의 서비스 반영 워크플로우 구축
+  - CSV/Excel 업로드, 입력 검증, 품질위험 예측, 공정편차 분석 및 분석 이력 관리
+  - FastAPI 기반 추론 API와 React 대시보드 연동, 통합 테스트 및 공개 체험 서비스 배포
+
+사출성형 공정값을 기반으로 우선 검사할 부품과 정상 참고 범위를 벗어난 공정변수를 제시하는 연구용 MVP입니다. 공개 실험 자료로 검증했으며, 실제 기업 생산 데이터 기반 독립 검증 및 현장 적용은 후속 과제입니다.
+
+- [Project Repository](https://github.com/hjus36/chungcheong-ICT-quality)
+- [공개 체험 서비스](https://chungcheong-ict-quality.onrender.com)
+
+<br />
+
 # 📞 Contact
 
 - **이메일** : [hjus36@naver.com](mailto:hjus36@naver.com)
